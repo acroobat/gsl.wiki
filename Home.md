@@ -1,10 +1,16 @@
 Welcome to the liblight wiki!
 
-`git submodule add https://github.com/moonlight-stream/moonlight-common-c  moonlight-common-c`
+Compile liblight
 
-`cd moonlight-common-c`
+`cd liblight`
 
-`git submodule update --init`
+`premake5 gmake && make`
 
-`cmake . && make`
+Compile plugin
+
+`cd plug`
+
+`premake5 gmake && make`
+
+
 
